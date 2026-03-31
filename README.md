@@ -1,5 +1,11 @@
 # Kalkulator Modern dengan Python
 
+<p align="center">
+  <img src="calculator-dark.png" alt="Tampilan Dark Mode Kalkulator" width="45%">
+  &nbsp; &nbsp; &nbsp;
+  <img src="calculator-light.png" alt="Tampilan Light Mode Kalkulator" width="45%">
+</p>
+
 Aplikasi kalkulator modern berbasis Graphical User Interface (GUI) yang dibuat menggunakan bahasa pemrograman Python dan library `customtkinter`.
 
 ## ✨ Fitur Unggulan
